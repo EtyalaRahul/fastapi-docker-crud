@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 import os
 
-API = os.getenv("API_URL", "http://localhost:8000")
+API = os.getenv("API_URL", "https://task-backend-latest-tz8c.onrender.com")
 
 st.title("Task Manager")
 
