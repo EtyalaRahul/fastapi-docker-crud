@@ -6,6 +6,8 @@ app = FastAPI()
 tasks = []
 next_id = 1
 
+# some changes detected let's see will docker containers rebuild when triggered
+
 class Task(BaseModel):
     title: str
 
